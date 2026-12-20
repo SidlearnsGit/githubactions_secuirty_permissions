@@ -6,8 +6,6 @@ on:
 jobs:
   assign-label:
     runs-on: ubuntu-latest
-    permissions:
-      issues: write
     steps:
       - name: Assign label
         env: 
